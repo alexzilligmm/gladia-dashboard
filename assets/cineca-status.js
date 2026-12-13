@@ -47,9 +47,12 @@
     if (!iso) return "—";
     const d = new Date(iso);
     if (Number.isNaN(d.getTime())) return "—";
+    // Date-only values are stored as 00:00 UTC; real timestamps are shown in CINECA's local time.
+    // Either way the day doesn't shift with the viewer's timezone.
+    const timeZone = d.getTime() % DAY_MS === 0 ? "UTC" : "Europe/Rome";
     return d.toLocaleDateString(
       "en-GB",
-      opts || { day: "2-digit", month: "short", year: "numeric" }
+      { timeZone, ...(opts || { day: "2-digit", month: "short", year: "numeric" }) }
     );
   }
 
@@ -264,7 +267,8 @@
   }
 
   function renderEvents(data) {
-    const events = (data.events || []).slice(0, 30);
+    // Continuations are reopened slices of an earlier outage; their notice is already listed.
+    const events = (data.events || []).filter((e) => !e.continues).slice(0, 30);
     if (!events.length) {
       return `<div class="cineca-comp-card"><div class="cineca-sec-title">Recent events</div><div class="cineca-sec-sub">Nothing reported in the last ${E(data.history_days || 90)} days.</div></div>`;
     }
