@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: "17 */3 * * *"
   workflow_dispatch:
+    inputs:
+      dump_items:
+        description: Upload the raw feed items as an artifact (for parser debugging)
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -20,7 +25,14 @@ jobs:
       - uses: actions/checkout@v5
 
       - name: Scrape CINECA feed
-        run: python3 scripts/scrape_cineca.py
+        run: python3 scripts/scrape_cineca.py ${{ inputs.dump_items && '--dump-items feed-items.json' || '' }}
+
+      - if: ${{ inputs.dump_items }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: feed-items
+          path: feed-items.json
+          retention-days: 7
 
       # fetched_at changes every run; only commit when the substance changes (at least daily, as the window slides).
       - name: Commit if changed

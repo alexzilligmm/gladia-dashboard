@@ -431,13 +431,23 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--emit-html", action="store_true", help="also write status.html with data baked in")
     ap.add_argument("--out", default="data/cineca-events.json")
+    ap.add_argument("--dump-items", metavar="PATH", help="also write the raw fetched feed items as JSON")
+    ap.add_argument("--from-items", metavar="PATH", help="parse items from a --dump-items file instead of fetching")
     args = ap.parse_args()
 
-    sys.stderr.write(f"Fetching {FEED_URL} (up to {MAX_PAGES} pages)…\n")
-    try:
-        items = fetch_feed_items()
-    except RuntimeError as e:
-        sys.exit(f"  ! {e}; leaving {args.out} untouched")
+    if args.from_items:
+        with open(args.from_items) as f:
+            items = [{**it, "pub": dt.datetime.fromisoformat(it["pub"]) if it["pub"] else None}
+                     for it in json.load(f)]
+    else:
+        sys.stderr.write(f"Fetching {FEED_URL} (up to {MAX_PAGES} pages)…\n")
+        try:
+            items = fetch_feed_items()
+        except RuntimeError as e:
+            sys.exit(f"  ! {e}; leaving {args.out} untouched")
+    if args.dump_items:
+        with open(args.dump_items, "w") as f:
+            json.dump(items, f, indent=1, default=iso)
     if not items:
         sys.exit(f"  ! feed returned no items; leaving {args.out} untouched")
     sys.stderr.write(f"  fetched {len(items)} items\n")
