@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-13T08:00:01.020905+00:00",
+  "fetched_at": "2026-12-13T08:17:09.408341+00:00",
   "source": "https://www.hpc.cineca.it/feed/",
   "history_days": 90,
   "components": [
@@ -30,19 +30,38 @@
   ],
   "events": [
     {
-      "title": "Leonardo: accounting procedure issue from December 5th",
-      "link": "https://www.hpc.cineca.it/newsletter/leonardo-accounting-procedure-issues-from-december-5th/",
-      "kind": "incident",
-      "severity": "partial",
+      "title": "Leonardo: reopening to production",
+      "link": "https://www.hpc.cineca.it/newsletter/leonardo-reopening-to-production/",
+      "kind": "resolved",
+      "severity": "info",
       "components": [
-        "scheduler"
+        "booster",
+        "dcgp",
+        "login"
       ],
-      "pub": "2026-12-09T12:18:00+00:00",
-      "start": "2026-12-05T00:00:00+00:00",
-      "end": "2026-12-10T12:18:00+00:00",
+      "pub": "2026-12-11T17:12:52+00:00",
+      "start": "2026-12-11T17:12:52+00:00",
+      "end": "2026-12-11T17:12:52+00:00",
       "resolved_link": null,
       "resolved_at": null,
-      "body": "Dear Users, We would like to inform you that we have experienced an issue with the accounting procedures on Leonardo. As a consequence, the budget consumption currently displayed by the saldo command for projects is lower than the real value. The issue has now been resolved, and the budget consumption for all projects from December 5th to today will be recalculated by tomorrow morning. Source"
+      "body": "11 December 2026 Dear Users, We would like to inform you that the operations required to implement the necessary patches on LEONARDO have been successfully completed. The compute nodes are progressively coming back to production. Access to the cluster has been restored. We apologize for the downtime and thank you for your patience and cooperation. Kind regards\u2026 Source"
+    },
+    {
+      "title": "Leonardo & G100: Access suspended due to a security vulnerability",
+      "link": "https://www.hpc.cineca.it/newsletter/leonardo-g100-access-suspended-due-to-a-security-vulnerability/",
+      "kind": "incident",
+      "severity": "major",
+      "components": [
+        "booster",
+        "dcgp",
+        "login"
+      ],
+      "pub": "2026-12-09T19:29:01+00:00",
+      "start": "2026-12-09T19:29:01+00:00",
+      "end": "2026-12-11T17:12:52+00:00",
+      "resolved_link": "https://www.hpc.cineca.it/newsletter/leonardo-reopening-to-production/",
+      "resolved_at": "2026-12-11T17:12:52+00:00",
+      "body": "9 December 2026 Dear Users, We regret to inform you that, due to a critical security vulnerability, access to the login nodes of Leonardo and G100 has been temporarily suspended while mitigation measures are being implemented. A reservation has been applied to all compute nodes to prevent the start of new jobs. Access to users\u2019 data remains available through the cluster data movers. Source"
     },
     {
       "title": "Leonardo Status Update: Filesystem Issue Resolved and Maintenance Progress",
@@ -51,29 +70,74 @@
       "severity": "info",
       "components": [
         "dcgp",
-        "scheduler",
         "storage"
       ],
       "pub": "2026-11-24T17:40:27+00:00",
-      "start": "2026-11-20T00:00:00+00:00",
-      "end": "2026-11-20T00:00:00+00:00",
+      "start": "2026-11-24T17:40:27+00:00",
+      "end": "2026-11-24T17:40:27+00:00",
       "resolved_link": null,
       "resolved_at": null,
       "body": "24 November 2026 Dear Users, We would like to provide an update on the current status of Leonardo. Please note that, due to an infrastructure incident related to the maintenance activities, all jobs running on the DCGP partition on the morning of November 23rd were terminated. In addition, due to a separate Slurm issue that occurred during the same period, all pending jobs were\u2026 Source"
     },
     {
-      "title": "REMINDER: Scheduled maintenance on Leonardo-Booster on November 23rd-24th, and on Leonardo-DCGP on November 25th-26th",
-      "link": "https://www.hpc.cineca.it/newsletter/reminder-scheduled-maintenance-on-leonardo-booster-on-november-23rd-24th-and-on-leonardo-dcgp-on-november-25th-26th/",
-      "kind": "reminder",
-      "severity": "maintenance",
+      "title": "DCGP Partition Temporarily Unavailable, slurm and lustre issues \u2013 UPDATE",
+      "link": "https://www.hpc.cineca.it/newsletter/dcgp-partition-temporarily-unavailable-slurm-and-lustre-issues-update/",
+      "kind": "update",
+      "severity": "info",
       "components": [
         "booster",
         "dcgp",
-        "scheduler"
+        "scheduler",
+        "storage"
+      ],
+      "pub": "2026-11-23T18:54:30+00:00",
+      "start": "2026-11-23T18:54:30+00:00",
+      "end": "2026-11-23T18:54:30+00:00",
+      "resolved_link": null,
+      "resolved_at": null,
+      "body": "23 November 2026 Dear Users, The DCGP partition is still unavailable. We expect to restore access by tomorrow. As previously announced, the Booster partition will remain under maintenance throughout tomorrow. In addition, two issues have been identified affecting the home filesystem and the Slurm scheduler: We apologize for the inconvenience and appreciate your patience and\u2026 Source"
+    },
+    {
+      "title": "DCGP Partition Temporarily Unavailable",
+      "link": "https://www.hpc.cineca.it/newsletter/dcgp-partition-temporarily-unavailable/",
+      "kind": "incident",
+      "severity": "partial",
+      "components": [
+        "dcgp"
+      ],
+      "pub": "2026-11-23T10:43:34+00:00",
+      "start": "2026-11-23T10:43:34+00:00",
+      "end": "2026-11-24T17:40:27+00:00",
+      "resolved_link": "https://www.hpc.cineca.it/newsletter/leonardo-status-update-filesystem-issue-resolved-and-maintenance-progress/",
+      "resolved_at": "2026-11-24T17:40:27+00:00",
+      "body": "23 November 2026 Dear users, We are currently experiencing some issues during the maintenance activities, and as a result, the DCGP partition is temporarily unavailable. We are working to resolve the issue as quickly as possible and resume the planned maintenance activities under normal conditions. We apologize for any inconvenience and thank you for your patience and\u2026 Source"
+    },
+    {
+      "title": "REMINDER: Scheduled maintenance on Leonardo-Booster on November 23rd-24th, and on Leonardo-DCGP on November 25th-26th",
+      "link": "https://www.hpc.cineca.it/newsletter/reminder-scheduled-maintenance-on-leonardo-booster-on-november-23rd-24th-and-on-leonardo-dcgp-on-november-25th-26th/",
+      "kind": "reminder",
+      "severity": "info",
+      "components": [
+        "booster"
       ],
       "pub": "2026-11-20T16:20:42+00:00",
       "start": "2026-11-23T00:00:00+00:00",
       "end": "2026-11-24T00:00:00+00:00",
+      "resolved_link": null,
+      "resolved_at": null,
+      "body": "20 November 2026 Dear users, this is to remind you that, starting from Monday, November 23rd, Leonardo will undergo scheduled maintenance operations that will make the cluster partially unavailable across the week. The scheduled maintenance plan is as follows: 23rd-24th November: the Booster partition will be not available. The partition will return to production for the most part at the\u2026 Source"
+    },
+    {
+      "title": "REMINDER: Scheduled maintenance on Leonardo-Booster on November 23rd-24th, and on Leonardo-DCGP on November 25th-26th",
+      "link": "https://www.hpc.cineca.it/newsletter/reminder-scheduled-maintenance-on-leonardo-booster-on-november-23rd-24th-and-on-leonardo-dcgp-on-november-25th-26th/",
+      "kind": "reminder",
+      "severity": "info",
+      "components": [
+        "dcgp"
+      ],
+      "pub": "2026-11-20T16:20:42+00:00",
+      "start": "2026-11-25T00:00:00+00:00",
+      "end": "2026-11-26T00:00:00+00:00",
       "resolved_link": null,
       "resolved_at": null,
       "body": "20 November 2026 Dear users, this is to remind you that, starting from Monday, November 23rd, Leonardo will undergo scheduled maintenance operations that will make the cluster partially unavailable across the week. The scheduled maintenance plan is as follows: 23rd-24th November: the Booster partition will be not available. The partition will return to production for the most part at the\u2026 Source"
@@ -84,15 +148,28 @@
       "kind": "scheduled",
       "severity": "maintenance",
       "components": [
-        "booster",
-        "dcgp",
-        "scheduler"
+        "booster"
       ],
       "pub": "2026-11-16T12:16:54+00:00",
       "start": "2026-11-23T00:00:00+00:00",
-      "end": "2026-11-24T17:40:27+00:00",
-      "resolved_link": "https://www.hpc.cineca.it/newsletter/leonardo-status-update-filesystem-issue-resolved-and-maintenance-progress/",
-      "resolved_at": "2026-11-24T17:40:27+00:00",
+      "end": "2026-11-24T00:00:00+00:00",
+      "resolved_link": null,
+      "resolved_at": null,
+      "body": "16 November 2026 Dear users, this is to inform you that, starting from Monday, November 23rd, Leonardo will undergo scheduled maintenance operations that will make the cluster partially unavailable across the week. The scheduled maintenance plan is as follows: 23rd-24th November: the Booster partition will be not available. The partition will return to production for the most part at the\u2026 Source"
+    },
+    {
+      "title": "Scheduled maintenance on Leonardo-Booster on November 23rd-24th, and on Leonardo-DCGP on November 25th-26th",
+      "link": "https://www.hpc.cineca.it/newsletter/scheduled-maintenance-on-leonardo-booster-on-november-23rd-24th-and-on-leonardo-dcgp-on-november-25th-26th/",
+      "kind": "scheduled",
+      "severity": "maintenance",
+      "components": [
+        "dcgp"
+      ],
+      "pub": "2026-11-16T12:16:54+00:00",
+      "start": "2026-11-25T00:00:00+00:00",
+      "end": "2026-11-26T00:00:00+00:00",
+      "resolved_link": null,
+      "resolved_at": null,
       "body": "16 November 2026 Dear users, this is to inform you that, starting from Monday, November 23rd, Leonardo will undergo scheduled maintenance operations that will make the cluster partially unavailable across the week. The scheduled maintenance plan is as follows: 23rd-24th November: the Booster partition will be not available. The partition will return to production for the most part at the\u2026 Source"
     },
     {
@@ -105,11 +182,27 @@
         "storage"
       ],
       "pub": "2026-11-04T17:40:25+00:00",
-      "start": "2026-11-20T00:00:00+00:00",
-      "end": "2026-11-20T00:00:00+00:00",
+      "start": "2026-11-04T17:40:25+00:00",
+      "end": "2026-11-04T17:40:25+00:00",
       "resolved_link": null,
       "resolved_at": null,
       "body": "4 November 2026 Dear Users, The issues affecting access to the Leonardo login nodes and storage areas have been resolved, and full cluster functionality has been restored. We recommend checking the status of your jobs, as the filesystem issues may have caused some of them to fail. We apologize for the inconvenience. Best regards, HPC User Support @ Source"
+    },
+    {
+      "title": "Leonardo: login and storage access disruption",
+      "link": "https://www.hpc.cineca.it/newsletter/leonardo-login-and-storage-access-disruption/",
+      "kind": "incident",
+      "severity": "partial",
+      "components": [
+        "login",
+        "storage"
+      ],
+      "pub": "2026-11-04T15:59:56+00:00",
+      "start": "2026-11-04T15:59:56+00:00",
+      "end": "2026-11-04T17:40:25+00:00",
+      "resolved_link": "https://www.hpc.cineca.it/newsletter/leonardo-login-and-storage-access-restored/",
+      "resolved_at": "2026-11-04T17:40:25+00:00",
+      "body": "4 November 2026 Dear Users, We are currently experiencing issues affecting access to the Leonardo login nodes and storage areas. Our team is actively working to restore full service functionality, and we will provide further updates as soon as more information becomes available. We apologize for the inconvenience and thank you for your patience. Best regards\u2026 Source"
     },
     {
       "title": "LEONARDO: Maintenance Completed",
@@ -118,13 +211,11 @@
       "severity": "info",
       "components": [
         "booster",
-        "dcgp",
-        "login",
-        "scheduler"
+        "dcgp"
       ],
       "pub": "2026-09-30T16:33:36+00:00",
-      "start": "2026-09-20T00:00:00+00:00",
-      "end": "2026-09-20T00:00:00+00:00",
+      "start": "2026-09-30T16:33:36+00:00",
+      "end": "2026-09-30T16:33:36+00:00",
       "resolved_link": null,
       "resolved_at": null,
       "body": "30 September 2026 Dear Users, We would like to inform you that the scheduled maintenance has been successfully completed and LEONARDO is now fully back in production. Since part of the maintenance activities was completed ahead of schedule, the compute nodes were made available again in the early afternoon. As a result, jobs in the queue were able to start execution before the end of\u2026 Source"
@@ -133,7 +224,7 @@
       "title": "REMINDER: Leonardo scheduled maintenance tomorrow, September 30th",
       "link": "https://www.hpc.cineca.it/newsletter/reminder-leonardo-scheduled-maintenance-tomorrow-september-30th/",
       "kind": "reminder",
-      "severity": "maintenance",
+      "severity": "info",
       "components": [
         "booster",
         "dcgp",
@@ -156,8 +247,8 @@
         "storage"
       ],
       "pub": "2026-09-23T14:52:26+00:00",
-      "start": "2026-09-23T00:00:00+00:00",
-      "end": "2026-09-23T00:00:00+00:00",
+      "start": "2026-09-23T14:52:26+00:00",
+      "end": "2026-09-23T14:52:26+00:00",
       "resolved_link": null,
       "resolved_at": null,
       "body": "Dear users, The issues recently affecting both Slurm account associations, preventing some users from submitting new jobs, and access to the Lustre filesystem, causing \u201cPermission denied\u201d errors in specific cases, have been resolved. Cluster operations are now back to normal, and we will continue to monitor the system. Please note that additional stabilization activities are still\u2026 Source"
@@ -169,7 +260,8 @@
       "severity": "maintenance",
       "components": [
         "booster",
-        "dcgp"
+        "dcgp",
+        "login"
       ],
       "pub": "2026-09-23T14:20:30+00:00",
       "start": "2026-09-30T00:00:00+00:00",
@@ -187,8 +279,8 @@
         "scheduler"
       ],
       "pub": "2026-09-21T16:36:30+00:00",
-      "start": "2026-09-21T00:00:00+00:00",
-      "end": "2026-09-21T00:00:00+00:00",
+      "start": "2026-09-21T16:36:30+00:00",
+      "end": "2026-09-21T16:36:30+00:00",
       "resolved_link": null,
       "resolved_at": null,
       "body": "Dear Users, The issue affecting Slurm account associations on Leonardo is still ongoing and continues to prevent the submission of new jobs on the cluster. While basic Slurm commands, such as and , continue to function normally, users may encounter errors when attempting to submit new jobs. Jobs that are already running are not expected to be affected. In addition to impacting job\u2026 Source"
@@ -202,7 +294,7 @@
         "scheduler"
       ],
       "pub": "2026-09-21T09:51:33+00:00",
-      "start": "2026-09-21T00:00:00+00:00",
+      "start": "2026-09-21T09:51:33+00:00",
       "end": "2026-09-23T14:52:26+00:00",
       "resolved_link": "https://www.hpc.cineca.it/newsletter/leonardo-job-submission-issues-resolved/",
       "resolved_at": "2026-09-23T14:52:26+00:00",
@@ -218,8 +310,8 @@
         "storage"
       ],
       "pub": "2026-09-17T14:52:36+00:00",
-      "start": "2026-09-17T00:00:00+00:00",
-      "end": "2026-09-17T00:00:00+00:00",
+      "start": "2026-09-17T14:52:36+00:00",
+      "end": "2026-09-17T14:52:36+00:00",
       "resolved_link": null,
       "resolved_at": null,
       "body": "Dear users, the recent problems regarding the access to Leonardo login nodes and the storage areas have been fixed. The situation is now stable, although we are still investigating for tracking the possible causes of the problem and we keep monitoring the situation. We remind you that, if you find your jobs in pending status with reason \u201cPartitionConfig\u201d, that it is a temporary condition and\u2026 Source"
@@ -227,18 +319,18 @@
     {
       "title": "Leonardo: ongoing access and storage issues",
       "link": "https://www.hpc.cineca.it/newsletter/leonardo-ongoing-access-and-storage-issues/",
-      "kind": "update",
-      "severity": "info",
+      "kind": "incident",
+      "severity": "partial",
       "components": [
         "login",
         "scheduler",
         "storage"
       ],
       "pub": "2026-09-16T16:11:12+00:00",
-      "start": "2026-09-16T00:00:00+00:00",
-      "end": "2026-09-16T00:00:00+00:00",
-      "resolved_link": null,
-      "resolved_at": null,
+      "start": "2026-09-16T16:11:12+00:00",
+      "end": "2026-09-17T14:52:36+00:00",
+      "resolved_link": "https://www.hpc.cineca.it/newsletter/leonardo-access-and-storage-issues-resolved/",
+      "resolved_at": "2026-09-17T14:52:36+00:00",
       "body": "Dear Users, we are currently experiencing issues affecting access to Leonardo login nodes and the storage areas. The slurm controller was rebooted to align its cache to the SlurmDB and no job failures have been caused by this event. However, many jobs are currently in a pending state with reason \u201cPartitionConfig\u201d. This is a temporary condition and will be resolved as soon as the scheduler is\u2026 Source"
     }
   ],
@@ -422,9 +514,9 @@
         "2026-12-06": "operational",
         "2026-12-07": "operational",
         "2026-12-08": "operational",
-        "2026-12-09": "operational",
-        "2026-12-10": "operational",
-        "2026-12-11": "operational",
+        "2026-12-09": "major",
+        "2026-12-10": "major",
+        "2026-12-11": "major",
         "2026-12-12": "operational",
         "2026-12-13": "operational"
       },
@@ -498,10 +590,10 @@
         "2026-11-20": "operational",
         "2026-11-21": "operational",
         "2026-11-22": "operational",
-        "2026-11-23": "maintenance",
-        "2026-11-24": "maintenance",
-        "2026-11-25": "operational",
-        "2026-11-26": "operational",
+        "2026-11-23": "partial",
+        "2026-11-24": "partial",
+        "2026-11-25": "maintenance",
+        "2026-11-26": "maintenance",
         "2026-11-27": "operational",
         "2026-11-28": "operational",
         "2026-11-29": "operational",
@@ -514,16 +606,16 @@
         "2026-12-06": "operational",
         "2026-12-07": "operational",
         "2026-12-08": "operational",
-        "2026-12-09": "operational",
-        "2026-12-10": "operational",
-        "2026-12-11": "operational",
+        "2026-12-09": "major",
+        "2026-12-10": "major",
+        "2026-12-11": "major",
         "2026-12-12": "operational",
         "2026-12-13": "operational"
       },
       "login": {
         "2026-09-15": "operational",
-        "2026-09-16": "operational",
-        "2026-09-17": "operational",
+        "2026-09-16": "partial",
+        "2026-09-17": "partial",
         "2026-09-18": "operational",
         "2026-09-19": "operational",
         "2026-09-20": "operational",
@@ -571,7 +663,7 @@
         "2026-11-01": "operational",
         "2026-11-02": "operational",
         "2026-11-03": "operational",
-        "2026-11-04": "operational",
+        "2026-11-04": "partial",
         "2026-11-05": "operational",
         "2026-11-06": "operational",
         "2026-11-07": "operational",
@@ -606,9 +698,9 @@
         "2026-12-06": "operational",
         "2026-12-07": "operational",
         "2026-12-08": "operational",
-        "2026-12-09": "operational",
-        "2026-12-10": "operational",
-        "2026-12-11": "operational",
+        "2026-12-09": "major",
+        "2026-12-10": "major",
+        "2026-12-11": "major",
         "2026-12-12": "operational",
         "2026-12-13": "operational"
       },
@@ -706,8 +798,8 @@
       },
       "storage": {
         "2026-09-15": "operational",
-        "2026-09-16": "operational",
-        "2026-09-17": "operational",
+        "2026-09-16": "partial",
+        "2026-09-17": "partial",
         "2026-09-18": "operational",
         "2026-09-19": "operational",
         "2026-09-20": "operational",
@@ -755,7 +847,7 @@
         "2026-11-01": "operational",
         "2026-11-02": "operational",
         "2026-11-03": "operational",
-        "2026-11-04": "operational",
+        "2026-11-04": "partial",
         "2026-11-05": "operational",
         "2026-11-06": "operational",
         "2026-11-07": "operational",
@@ -798,8 +890,8 @@
       },
       "scheduler": {
         "2026-09-15": "operational",
-        "2026-09-16": "operational",
-        "2026-09-17": "operational",
+        "2026-09-16": "partial",
+        "2026-09-17": "partial",
         "2026-09-18": "operational",
         "2026-09-19": "operational",
         "2026-09-20": "operational",
@@ -866,8 +958,8 @@
         "2026-11-20": "operational",
         "2026-11-21": "operational",
         "2026-11-22": "operational",
-        "2026-11-23": "maintenance",
-        "2026-11-24": "maintenance",
+        "2026-11-23": "operational",
+        "2026-11-24": "operational",
         "2026-11-25": "operational",
         "2026-11-26": "operational",
         "2026-11-27": "operational",
@@ -878,12 +970,12 @@
         "2026-12-02": "operational",
         "2026-12-03": "operational",
         "2026-12-04": "operational",
-        "2026-12-05": "partial",
-        "2026-12-06": "partial",
-        "2026-12-07": "partial",
-        "2026-12-08": "partial",
-        "2026-12-09": "partial",
-        "2026-12-10": "partial",
+        "2026-12-05": "operational",
+        "2026-12-06": "operational",
+        "2026-12-07": "operational",
+        "2026-12-08": "operational",
+        "2026-12-09": "operational",
+        "2026-12-10": "operational",
         "2026-12-11": "operational",
         "2026-12-12": "operational",
         "2026-12-13": "operational"
@@ -891,28 +983,28 @@
     },
     "uptime": {
       "booster": {
-        "strict_pct": 96.67,
-        "soft_pct": 100.0
+        "strict_pct": 93.33,
+        "soft_pct": 96.67
       },
       "dcgp": {
-        "strict_pct": 96.67,
-        "soft_pct": 100.0
+        "strict_pct": 91.11,
+        "soft_pct": 94.44
       },
       "login": {
-        "strict_pct": 98.89,
-        "soft_pct": 100.0
+        "strict_pct": 92.22,
+        "soft_pct": 93.33
       },
       "datamover": {
         "strict_pct": 100.0,
         "soft_pct": 100.0
       },
       "storage": {
-        "strict_pct": 100.0,
-        "soft_pct": 100.0
+        "strict_pct": 96.67,
+        "soft_pct": 96.67
       },
       "scheduler": {
-        "strict_pct": 87.78,
-        "soft_pct": 90.0
+        "strict_pct": 94.44,
+        "soft_pct": 94.44
       }
     }
   }
