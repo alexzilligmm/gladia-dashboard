@@ -71,6 +71,8 @@ def fetch_feed_items():
         try:
             data = http_get(url)
         except Exception as e:
+            if page == 1:
+                raise RuntimeError(f"feed fetch failed: {e}") from e
             sys.stderr.write(f"  ! page {page} fetch failed: {e}\n")
             break
         root = ET.fromstring(data)
@@ -392,39 +394,13 @@ def build_daily(events):
     return {"days": [d.date().isoformat() for d in days], "matrix": matrix, "uptime": uptime}
 
 
-def current_status(events, daily):
-    """Determine overall current status."""
-    now = dt.datetime.now(dt.timezone.utc)
-    active = []
-    upcoming = []
-    for ev in events:
-        if not ev["start"]:
-            continue
-        if ev["kind"] in ("resolved",):
-            continue
-        if ev["start"] <= now <= ev["end"]:
-            active.append(ev)
-        elif ev["start"] > now and (ev["start"] - now) <= dt.timedelta(days=14):
-            upcoming.append(ev)
-
-    if any(e["severity"] == "major" for e in active):
-        state, label = "major", "Major Outage"
-    elif any(e["severity"] == "partial" for e in active):
-        state, label = "partial", "Partial Outage"
-    elif any(e["severity"] == "maintenance" for e in active):
-        state, label = "maintenance", "Scheduled Maintenance In Progress"
-    else:
-        state, label = "operational", "All Systems Operational"
-    return {"state": state, "label": label, "active": active, "upcoming": upcoming}
-
-
 # ---- Serialization ---------------------------------------------------------
 
 def iso(d):
     return d.isoformat() if isinstance(d, dt.datetime) else d
 
 
-def serialize(events, daily, status):
+def serialize(events, daily):
     def ev(e):
         return {
             "title": e["title"],
@@ -446,9 +422,6 @@ def serialize(events, daily, status):
         "components": [{"id": cid, "label": label} for cid, label, _ in COMPONENTS],
         "events": [ev(e) for e in sorted(events, key=lambda x: x["pub"] or dt.datetime.min.replace(tzinfo=dt.timezone.utc), reverse=True)],
         "daily": daily,
-        "current": {"state": status["state"], "label": status["label"]},
-        "active":   [ev(e) for e in status["active"]],
-        "upcoming": [ev(e) for e in sorted(status["upcoming"], key=lambda x: x["start"])],
     }
 
 
@@ -461,15 +434,19 @@ def main():
     args = ap.parse_args()
 
     sys.stderr.write(f"Fetching {FEED_URL} (up to {MAX_PAGES} pages)…\n")
-    items = fetch_feed_items()
+    try:
+        items = fetch_feed_items()
+    except RuntimeError as e:
+        sys.exit(f"  ! {e}; leaving {args.out} untouched")
+    if not items:
+        sys.exit(f"  ! feed returned no items; leaving {args.out} untouched")
     sys.stderr.write(f"  fetched {len(items)} items\n")
 
     events = build_events(items)
     sys.stderr.write(f"  kept {len(events)} Leonardo events in last {HISTORY_DAYS}d\n")
 
     daily = build_daily(events)
-    status = current_status(events, daily)
-    out = serialize(events, daily, status)
+    out = serialize(events, daily)
 
     with open(args.out, "w") as f:
         json.dump(out, f, indent=2, default=str)

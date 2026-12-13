@@ -130,6 +130,8 @@ select.form-input{cursor:pointer;-webkit-appearance:none;appearance:none;backgro
 .cineca-state-partial .cineca-banner-dot{background:var(--warn);box-shadow:0 0 0 3px rgba(180,118,40,.18)}
 .cineca-state-major{border-left-color:var(--bad);background:rgba(130,34,53,.06)}
 .cineca-state-major .cineca-banner-dot{background:var(--bad);box-shadow:0 0 0 3px rgba(130,34,53,.18);animation:pulse 1.4s infinite}
+.cineca-state-unknown{border-left-color:var(--ink-faint);background:var(--card-alt)}
+.cineca-state-unknown .cineca-banner-dot{background:var(--ink-faint);box-shadow:0 0 0 3px var(--rule-soft)}
 .cineca-au-wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px;margin-bottom:14px}
 .cineca-au-block{background:var(--card);border:1px solid var(--rule);border-radius:3px;padding:16px 18px;box-shadow:var(--shadow)}
 .cineca-au-head{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-muted);font-weight:500;padding-bottom:10px;margin-bottom:8px;border-bottom:1px solid var(--rule-soft)}
@@ -154,7 +156,7 @@ select.form-input{cursor:pointer;-webkit-appearance:none;appearance:none;backgro
 .cineca-dot{width:10px;height:10px;border-radius:50%;flex-shrink:0}
 .cineca-comp-label{font-size:13px;font-weight:500;color:var(--ink);line-height:1.2}
 .cineca-comp-state{font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-muted);margin-top:2px}
-.cineca-timeline{display:grid;grid-template-columns:repeat(90,1fr);gap:1px;height:24px;width:100%}
+.cineca-timeline{display:grid;gap:1px;height:24px;width:100%}
 .cineca-tcell{display:block;width:100%;height:100%;border-radius:1px;background:var(--rule-soft);transition:transform .12s}
 .cineca-tcell:hover{transform:scaleY(1.2);outline:1px solid var(--ink)}
 .cineca-sev-operational{background:rgba(90,127,62,.55)}
@@ -165,6 +167,7 @@ select.form-input{cursor:pointer;-webkit-appearance:none;appearance:none;backgro
 .cineca-dot.cineca-sev-maintenance{background:var(--warn)}
 .cineca-dot.cineca-sev-partial{background:var(--warn)}
 .cineca-dot.cineca-sev-major{background:var(--bad)}
+.cineca-dot.cineca-sev-unknown{background:var(--ink-faint)}
 .cineca-comp-uptime{text-align:right}
 .cineca-comp-uptime-val{font-family:'EB Garamond',Georgia,serif;font-size:18px;color:var(--ink);font-weight:500;line-height:1}
 .cineca-comp-uptime-lbl{font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-muted);margin-top:2px}
@@ -473,7 +476,7 @@ document.getElementById("stats").innerHTML=`<div class="stat"><div class="stat-l
 document.getElementById("ct-projects").textContent=all.length;document.getElementById("ct-members").textContent=S.users.length;
 document.getElementById("content").innerHTML=S.view==="projects"?rP():S.view==="members"?rM():S.view==="guide"?rG():S.view==="cineca"?rCineca():rF()}
 
-function rCineca(){return'<div class="loading">Fetching CINECA newsletter…</div>'}
+function rCineca(){return'<div class="loading" data-cineca-loading>Fetching CINECA newsletter…</div>'}
 
 function rP(){let bs=sortB([...aB()]);if(S.filterActive)bs=bs.filter(b=>{const k=pS(b).k;return k==="active"||k==="ending"});if(!bs.length)return'<div class="loading">No projects match.</div>';return`<div style="margin-top:20px">${bs.map(rPC).join("")}</div>`}
 

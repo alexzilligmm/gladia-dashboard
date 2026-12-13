@@ -1,0 +1,41 @@
+name: cineca-status
+
+on:
+  schedule:
+    - cron: "17 */3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cineca-status
+  cancel-in-progress: false
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Scrape CINECA feed
+        run: python3 scripts/scrape_cineca.py
+
+      # fetched_at changes every run; only commit when the substance changes (at least daily, as the window slides).
+      - name: Commit if changed
+        run: |
+          if diff -q <(git show HEAD:data/cineca-events.json | jq -S 'del(.fetched_at)') \
+                     <(jq -S 'del(.fetched_at)' data/cineca-events.json) >/dev/null; then
+            echo "No changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/cineca-events.json
+          git commit -m "cineca status $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3; do
+            git pull --rebase --quiet && git push && exit 0
+            sleep 5
+          done
+          exit 1
