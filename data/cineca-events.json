@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-16T08:41:56.793160+00:00",
+  "fetched_at": "2026-12-16T19:30:38.205638+00:00",
   "source": "https://www.hpc.cineca.it/feed/",
   "history_days": 90,
   "components": [
@@ -29,6 +29,21 @@
     }
   ],
   "events": [
+    {
+      "title": "Leonardo & Pitagora: Temporary suspension of login nodes access due to security vulnerability",
+      "link": "https://www.hpc.cineca.it/newsletter/temporary-suspension-of-login-nodes-access-to-leonardo-and-pitagora-due-to-security-vulnerability/",
+      "kind": "incident",
+      "severity": "major",
+      "components": [
+        "login"
+      ],
+      "pub": "2026-12-16T19:18:41+00:00",
+      "start": "2026-12-16T19:18:41+00:00",
+      "end": "2026-12-17T19:18:41+00:00",
+      "resolved_link": null,
+      "resolved_at": null,
+      "body": "16 December 2026 Dear Users, We regret to inform you that, due to a new critical security vulnerability, access to the login nodes of Leonardo and Pitagora has been temporarily suspended while mitigation measures are being implemented. Running jobs will continue to be monitored, and queued jobs may start as usual. However, as a precautionary measure, access to the login nodes has\u2026 Source"
+    },
     {
       "title": "Leonardo: reopening to production",
       "link": "https://www.hpc.cineca.it/newsletter/leonardo-reopening-to-production/",
@@ -299,39 +314,6 @@
       "resolved_link": "https://www.hpc.cineca.it/newsletter/leonardo-job-submission-issues-resolved/",
       "resolved_at": "2026-09-23T14:52:26+00:00",
       "body": "Dear users, We are currently experiencing an issue affecting Slurm account associations, which is preventing the submission of new jobs on the cluster. While basic Slurm commands, such as and , continue to operate normally, users may encounter errors when attempting to submit new jobs. Jobs that are already running are not expected to be affected. Our team is actively investigating\u2026 Source"
-    },
-    {
-      "title": "Leonardo: access and storage issues resolved",
-      "link": "https://www.hpc.cineca.it/newsletter/leonardo-access-and-storage-issues-resolved/",
-      "kind": "resolved",
-      "severity": "info",
-      "components": [
-        "login",
-        "storage"
-      ],
-      "pub": "2026-09-17T14:52:36+00:00",
-      "start": "2026-09-17T14:52:36+00:00",
-      "end": "2026-09-17T14:52:36+00:00",
-      "resolved_link": null,
-      "resolved_at": null,
-      "body": "Dear users, the recent problems regarding the access to Leonardo login nodes and the storage areas have been fixed. The situation is now stable, although we are still investigating for tracking the possible causes of the problem and we keep monitoring the situation. We remind you that, if you find your jobs in pending status with reason \u201cPartitionConfig\u201d, that it is a temporary condition and\u2026 Source"
-    },
-    {
-      "title": "Leonardo: ongoing access and storage issues",
-      "link": "https://www.hpc.cineca.it/newsletter/leonardo-ongoing-access-and-storage-issues/",
-      "kind": "incident",
-      "severity": "partial",
-      "components": [
-        "login",
-        "scheduler",
-        "storage"
-      ],
-      "pub": "2026-09-16T16:11:12+00:00",
-      "start": "2026-09-16T16:11:12+00:00",
-      "end": "2026-09-17T14:52:36+00:00",
-      "resolved_link": "https://www.hpc.cineca.it/newsletter/leonardo-access-and-storage-issues-resolved/",
-      "resolved_at": "2026-09-17T14:52:36+00:00",
-      "body": "Dear Users, we are currently experiencing issues affecting access to Leonardo login nodes and the storage areas. The slurm controller was rebooted to align its cache to the SlurmDB and no job failures have been caused by this event. However, many jobs are currently in a pending state with reason \u201cPartitionConfig\u201d. This is a temporary condition and will be resolved as soon as the scheduler is\u2026 Source"
     }
   ],
   "daily": {
@@ -702,7 +684,7 @@
         "2026-12-13": "operational",
         "2026-12-14": "operational",
         "2026-12-15": "operational",
-        "2026-12-16": "operational"
+        "2026-12-16": "major"
       },
       "datamover": {
         "2026-09-18": "operational",
@@ -991,8 +973,8 @@
         "soft_pct": 94.44
       },
       "login": {
-        "strict_pct": 94.44,
-        "soft_pct": 95.56
+        "strict_pct": 93.33,
+        "soft_pct": 94.44
       },
       "datamover": {
         "strict_pct": 100.0,
