@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-17T01:49:03.377679+00:00",
+  "fetched_at": "2026-12-18T05:37:10.881803+00:00",
   "source": "https://www.hpc.cineca.it/feed/",
   "history_days": 90,
   "components": [
@@ -318,7 +318,6 @@
   ],
   "daily": {
     "days": [
-      "2026-09-19",
       "2026-09-20",
       "2026-09-21",
       "2026-09-22",
@@ -407,11 +406,11 @@
       "2026-12-14",
       "2026-12-15",
       "2026-12-16",
-      "2026-12-17"
+      "2026-12-17",
+      "2026-12-18"
     ],
     "matrix": {
       "booster": {
-        "2026-09-19": "operational",
         "2026-09-20": "operational",
         "2026-09-21": "operational",
         "2026-09-22": "operational",
@@ -500,10 +499,10 @@
         "2026-12-14": "operational",
         "2026-12-15": "operational",
         "2026-12-16": "operational",
-        "2026-12-17": "operational"
+        "2026-12-17": "operational",
+        "2026-12-18": "operational"
       },
       "dcgp": {
-        "2026-09-19": "operational",
         "2026-09-20": "operational",
         "2026-09-21": "operational",
         "2026-09-22": "operational",
@@ -592,10 +591,10 @@
         "2026-12-14": "operational",
         "2026-12-15": "operational",
         "2026-12-16": "operational",
-        "2026-12-17": "operational"
+        "2026-12-17": "operational",
+        "2026-12-18": "operational"
       },
       "login": {
-        "2026-09-19": "operational",
         "2026-09-20": "operational",
         "2026-09-21": "operational",
         "2026-09-22": "operational",
@@ -684,10 +683,10 @@
         "2026-12-14": "operational",
         "2026-12-15": "operational",
         "2026-12-16": "major",
-        "2026-12-17": "major"
+        "2026-12-17": "major",
+        "2026-12-18": "operational"
       },
       "datamover": {
-        "2026-09-19": "operational",
         "2026-09-20": "operational",
         "2026-09-21": "operational",
         "2026-09-22": "operational",
@@ -776,10 +775,10 @@
         "2026-12-14": "operational",
         "2026-12-15": "operational",
         "2026-12-16": "operational",
-        "2026-12-17": "operational"
+        "2026-12-17": "operational",
+        "2026-12-18": "operational"
       },
       "storage": {
-        "2026-09-19": "operational",
         "2026-09-20": "operational",
         "2026-09-21": "operational",
         "2026-09-22": "operational",
@@ -868,10 +867,10 @@
         "2026-12-14": "operational",
         "2026-12-15": "operational",
         "2026-12-16": "operational",
-        "2026-12-17": "operational"
+        "2026-12-17": "operational",
+        "2026-12-18": "operational"
       },
       "scheduler": {
-        "2026-09-19": "operational",
         "2026-09-20": "operational",
         "2026-09-21": "partial",
         "2026-09-22": "partial",
@@ -960,7 +959,8 @@
         "2026-12-14": "operational",
         "2026-12-15": "operational",
         "2026-12-16": "operational",
-        "2026-12-17": "operational"
+        "2026-12-17": "operational",
+        "2026-12-18": "operational"
       }
     },
     "uptime": {
