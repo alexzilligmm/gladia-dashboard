@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-18T05:37:10.881803+00:00",
+  "fetched_at": "2026-12-18T19:51:06.777177+00:00",
   "source": "https://www.hpc.cineca.it/feed/",
   "history_days": 90,
   "components": [
@@ -29,6 +29,21 @@
     }
   ],
   "events": [
+    {
+      "title": "Leonardo, Pitagora, EFGW: Update on Login Node Access Suspension",
+      "link": "https://www.hpc.cineca.it/newsletter/leonardo-pitagora-efgw-update-on-login-node-access-suspension/",
+      "kind": "incident",
+      "severity": "major",
+      "components": [
+        "login"
+      ],
+      "pub": "2026-12-18T18:10:26+00:00",
+      "start": "2026-12-18T18:10:26+00:00",
+      "end": "2026-12-19T18:10:26+00:00",
+      "resolved_link": null,
+      "resolved_at": null,
+      "body": "18 December 2026 Dear Users, Following our previous announcements regarding the temporary suspension of access to Leonardo, Pitagora, and EFGW login nodes due to a critical security vulnerability, we would like to provide an update on the current situation. Access to the login nodes remains suspended, as the security patch has not yet been released. Our teams are actively\u2026 Source"
+    },
     {
       "title": "Leonardo & Pitagora: Temporary suspension of login nodes access due to security vulnerability",
       "link": "https://www.hpc.cineca.it/newsletter/temporary-suspension-of-login-nodes-access-to-leonardo-and-pitagora-due-to-security-vulnerability/",
@@ -684,7 +699,7 @@
         "2026-12-15": "operational",
         "2026-12-16": "major",
         "2026-12-17": "major",
-        "2026-12-18": "operational"
+        "2026-12-18": "major"
       },
       "datamover": {
         "2026-09-20": "operational",
@@ -973,8 +988,8 @@
         "soft_pct": 94.44
       },
       "login": {
-        "strict_pct": 92.22,
-        "soft_pct": 93.33
+        "strict_pct": 91.11,
+        "soft_pct": 92.22
       },
       "datamover": {
         "strict_pct": 100.0,
