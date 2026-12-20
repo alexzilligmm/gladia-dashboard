@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20T05:17:35.655028+00:00",
+  "fetched_at": "2026-12-20T19:24:25.163134+00:00",
   "source": "https://www.hpc.cineca.it/feed/",
   "history_days": 90,
   "components": [
@@ -299,21 +299,6 @@
       "resolved_link": "https://www.hpc.cineca.it/newsletter/leonardo-maintenance-completed-11/",
       "resolved_at": "2026-09-30T16:33:36+00:00",
       "body": "Dear Users, This is to inform you that Leonardo will be under maintenance on Wednesday, 30th September. During the maintenance operations both Booster and DCGP compute nodes will not be available. We expect to bring the cluster in production within the afternoon of the same day. Best regards, HPC User Support @ Source"
-    },
-    {
-      "title": "UPDATE: LEONARDO Job Submission Issues",
-      "link": "https://www.hpc.cineca.it/newsletter/update-leonardo-job-submission-issues/",
-      "kind": "update",
-      "severity": "info",
-      "components": [
-        "scheduler"
-      ],
-      "pub": "2026-09-21T16:36:30+00:00",
-      "start": "2026-09-21T16:36:30+00:00",
-      "end": "2026-09-21T16:36:30+00:00",
-      "resolved_link": null,
-      "resolved_at": null,
-      "body": "Dear Users, The issue affecting Slurm account associations on Leonardo is still ongoing and continues to prevent the submission of new jobs on the cluster. While basic Slurm commands, such as and , continue to function normally, users may encounter errors when attempting to submit new jobs. Jobs that are already running are not expected to be affected. In addition to impacting job\u2026 Source"
     },
     {
       "title": "LEONARDO: Job Submission Issues",
