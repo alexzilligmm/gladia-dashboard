@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-22T02:44:15.176787+00:00",
+  "fetched_at": "2026-12-22T19:27:31.054922+00:00",
   "source": "https://www.hpc.cineca.it/feed/",
   "history_days": 90,
   "components": [
@@ -30,6 +30,26 @@
   ],
   "events": [
     {
+      "title": "Pitagora, EFGW: Full Restoration of Production Services. Update on Leonardo.",
+      "link": "https://www.hpc.cineca.it/newsletter/efgw-full-restoration-of-production-services/",
+      "kind": "update",
+      "severity": "info",
+      "components": [
+        "booster",
+        "datamover",
+        "dcgp",
+        "login",
+        "scheduler",
+        "storage"
+      ],
+      "pub": "2026-12-22T18:09:34+00:00",
+      "start": "2026-12-22T18:09:34+00:00",
+      "end": "2026-12-22T18:09:34+00:00",
+      "resolved_link": null,
+      "resolved_at": null,
+      "body": "22 December 2026 Dear Users, We are pleased to inform you that Pitagora and the Eurofusion Gateway have been fully restored to production. The identified security vulnerabilities have been addressed through the implementation of a mitigation measure, which has been successfully applied across both environments. As part of this process, running jobs on both clusters had to be\u2026 Source"
+    },
+    {
       "title": "Leonardo, Pitagora, EFGW: Update on Login Node Access Suspension",
       "link": "https://www.hpc.cineca.it/newsletter/leonardo-pitagora-efgw-update-on-login-node-access-suspension/",
       "kind": "incident",
@@ -39,7 +59,7 @@
       ],
       "pub": "2026-12-18T18:10:26+00:00",
       "start": "2026-12-18T18:10:26+00:00",
-      "end": "2026-12-19T18:10:26+00:00",
+      "end": "2026-12-23T18:09:34+00:00",
       "resolved_link": null,
       "resolved_at": null,
       "body": "18 December 2026 Dear Users, Following our previous announcements regarding the temporary suspension of access to Leonardo, Pitagora, and EFGW login nodes due to a critical security vulnerability, we would like to provide an update on the current situation. Access to the login nodes remains suspended, as the security patch has not yet been released. Our teams are actively\u2026 Source"
@@ -268,22 +288,6 @@
       "body": "Dear Users, This is to remind you that Leonardo will be under maintenance tomorrow starting from 8:00 CEST, September 30th. Login nodes will be temporarily unavailable at the beginning of the maintenance activities. During the maintenance, both the Booster and DCGP compute nodes will be unavailable, while the Data Mover system will remain available throughout the maintenance window. Source"
     },
     {
-      "title": "LEONARDO: Job Submission and Filesystem Issues Resolved",
-      "link": "https://www.hpc.cineca.it/newsletter/leonardo-job-submission-issues-resolved/",
-      "kind": "resolved",
-      "severity": "info",
-      "components": [
-        "scheduler",
-        "storage"
-      ],
-      "pub": "2026-09-23T14:52:26+00:00",
-      "start": "2026-09-23T14:52:26+00:00",
-      "end": "2026-09-23T14:52:26+00:00",
-      "resolved_link": null,
-      "resolved_at": null,
-      "body": "Dear users, The issues recently affecting both Slurm account associations, preventing some users from submitting new jobs, and access to the Lustre filesystem, causing \u201cPermission denied\u201d errors in specific cases, have been resolved. Cluster operations are now back to normal, and we will continue to monitor the system. Please note that additional stabilization activities are still\u2026 Source"
-    },
-    {
       "title": "Leonardo: scheduled maintenance on September 30th",
       "link": "https://www.hpc.cineca.it/newsletter/leonardo-scheduled-maintenance-on-september-30th/",
       "kind": "scheduled",
@@ -299,21 +303,6 @@
       "resolved_link": "https://www.hpc.cineca.it/newsletter/leonardo-maintenance-completed-11/",
       "resolved_at": "2026-09-30T16:33:36+00:00",
       "body": "Dear Users, This is to inform you that Leonardo will be under maintenance on Wednesday, 30th September. During the maintenance operations both Booster and DCGP compute nodes will not be available. We expect to bring the cluster in production within the afternoon of the same day. Best regards, HPC User Support @ Source"
-    },
-    {
-      "title": "LEONARDO: Job Submission Issues",
-      "link": "https://www.hpc.cineca.it/newsletter/leonardo-job-submission-issues/",
-      "kind": "incident",
-      "severity": "partial",
-      "components": [
-        "scheduler"
-      ],
-      "pub": "2026-09-21T09:51:33+00:00",
-      "start": "2026-09-21T09:51:33+00:00",
-      "end": "2026-09-23T14:52:26+00:00",
-      "resolved_link": "https://www.hpc.cineca.it/newsletter/leonardo-job-submission-issues-resolved/",
-      "resolved_at": "2026-09-23T14:52:26+00:00",
-      "body": "Dear users, We are currently experiencing an issue affecting Slurm account associations, which is preventing the submission of new jobs on the cluster. While basic Slurm commands, such as and , continue to operate normally, users may encounter errors when attempting to submit new jobs. Jobs that are already running are not expected to be affected. Our team is actively investigating\u2026 Source"
     }
   ],
   "daily": {
@@ -682,9 +671,9 @@
         "2026-12-17": "major",
         "2026-12-18": "major",
         "2026-12-19": "major",
-        "2026-12-20": "operational",
-        "2026-12-21": "operational",
-        "2026-12-22": "operational"
+        "2026-12-20": "major",
+        "2026-12-21": "major",
+        "2026-12-22": "major"
       },
       "datamover": {
         "2026-09-24": "operational",
@@ -973,8 +962,8 @@
         "soft_pct": 94.44
       },
       "login": {
-        "strict_pct": 90.0,
-        "soft_pct": 91.11
+        "strict_pct": 86.67,
+        "soft_pct": 87.78
       },
       "datamover": {
         "strict_pct": 100.0,
