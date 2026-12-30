@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-29T17:23:46.576389+00:00",
+  "fetched_at": "2026-12-30T06:48:27.570581+00:00",
   "source": "https://www.hpc.cineca.it/feed/",
   "history_days": 90,
   "components": [
@@ -253,28 +253,10 @@
       "resolved_link": "https://www.hpc.cineca.it/newsletter/leonardo-login-and-storage-access-restored/",
       "resolved_at": "2026-11-04T17:40:25+00:00",
       "body": "4 November 2026 Dear Users, We are currently experiencing issues affecting access to the Leonardo login nodes and storage areas. Our team is actively working to restore full service functionality, and we will provide further updates as soon as more information becomes available. We apologize for the inconvenience and thank you for your patience. Best regards\u2026 Source"
-    },
-    {
-      "title": "REMINDER: Leonardo scheduled maintenance tomorrow, September 30th",
-      "link": "https://www.hpc.cineca.it/newsletter/reminder-leonardo-scheduled-maintenance-tomorrow-september-30th/",
-      "kind": "reminder",
-      "severity": "info",
-      "components": [
-        "booster",
-        "dcgp",
-        "login"
-      ],
-      "pub": "2026-09-29T08:07:37+00:00",
-      "start": "2026-09-30T00:00:00+00:00",
-      "end": "2026-09-30T00:00:00+00:00",
-      "resolved_link": null,
-      "resolved_at": null,
-      "body": "Dear Users, This is to remind you that Leonardo will be under maintenance tomorrow starting from 8:00 CEST, September 30th. Login nodes will be temporarily unavailable at the beginning of the maintenance activities. During the maintenance, both the Booster and DCGP compute nodes will be unavailable, while the Data Mover system will remain available throughout the maintenance window. Source"
     }
   ],
   "daily": {
     "days": [
-      "2026-10-01",
       "2026-10-02",
       "2026-10-03",
       "2026-10-04",
@@ -363,11 +345,11 @@
       "2026-12-26",
       "2026-12-27",
       "2026-12-28",
-      "2026-12-29"
+      "2026-12-29",
+      "2026-12-30"
     ],
     "matrix": {
       "booster": {
-        "2026-10-01": "operational",
         "2026-10-02": "operational",
         "2026-10-03": "operational",
         "2026-10-04": "operational",
@@ -456,10 +438,10 @@
         "2026-12-26": "operational",
         "2026-12-27": "operational",
         "2026-12-28": "operational",
-        "2026-12-29": "operational"
+        "2026-12-29": "operational",
+        "2026-12-30": "operational"
       },
       "dcgp": {
-        "2026-10-01": "operational",
         "2026-10-02": "operational",
         "2026-10-03": "operational",
         "2026-10-04": "operational",
@@ -548,10 +530,10 @@
         "2026-12-26": "operational",
         "2026-12-27": "operational",
         "2026-12-28": "operational",
-        "2026-12-29": "operational"
+        "2026-12-29": "operational",
+        "2026-12-30": "operational"
       },
       "login": {
-        "2026-10-01": "operational",
         "2026-10-02": "operational",
         "2026-10-03": "operational",
         "2026-10-04": "operational",
@@ -640,10 +622,10 @@
         "2026-12-26": "operational",
         "2026-12-27": "operational",
         "2026-12-28": "operational",
-        "2026-12-29": "operational"
+        "2026-12-29": "operational",
+        "2026-12-30": "operational"
       },
       "datamover": {
-        "2026-10-01": "operational",
         "2026-10-02": "operational",
         "2026-10-03": "operational",
         "2026-10-04": "operational",
@@ -732,10 +714,10 @@
         "2026-12-26": "operational",
         "2026-12-27": "operational",
         "2026-12-28": "operational",
-        "2026-12-29": "operational"
+        "2026-12-29": "operational",
+        "2026-12-30": "operational"
       },
       "storage": {
-        "2026-10-01": "operational",
         "2026-10-02": "operational",
         "2026-10-03": "operational",
         "2026-10-04": "operational",
@@ -824,10 +806,10 @@
         "2026-12-26": "operational",
         "2026-12-27": "operational",
         "2026-12-28": "operational",
-        "2026-12-29": "operational"
+        "2026-12-29": "operational",
+        "2026-12-30": "operational"
       },
       "scheduler": {
-        "2026-10-01": "operational",
         "2026-10-02": "operational",
         "2026-10-03": "operational",
         "2026-10-04": "operational",
@@ -916,7 +898,8 @@
         "2026-12-26": "operational",
         "2026-12-27": "operational",
         "2026-12-28": "operational",
-        "2026-12-29": "operational"
+        "2026-12-29": "operational",
+        "2026-12-30": "operational"
       }
     },
     "uptime": {
